@@ -1,4 +1,3 @@
-# Logger
 <pre>
 <code>
 class MainActivity : AppCompatActivity(){
