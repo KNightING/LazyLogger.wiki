@@ -1,4 +1,3 @@
-# File
 <pre>
 <code>
 class MainActivity : AppCompatActivity(){
