@@ -14,7 +14,7 @@ class MainActivity : AppCompatActivity(){
       LazyLogFile("logName1","fileFullPath1"),
 
       //will write level ,info,warn,error log
-      LazyLogFile("logName2","fileFullPath2",LazyLog.Level.INFO,LazyLog.Level.ERROR), 
+      LazyLogFile("logName2","fileFullPath2",LazyLog.Level.INFO,LazyLog.Level.ERROR)
     )
 
     logger.d("write log to file")
