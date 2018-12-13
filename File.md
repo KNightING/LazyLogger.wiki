@@ -12,7 +12,7 @@ class MainActivity : AppCompatActivity(){
       //will write level debug,info,warn,error log
       LazyLogFile("logName1","fileFullPath1"),
 
-      //will write level ,info,warn,error log
+      //will write level info,warn,error log
       LazyLogFile("logName2","fileFullPath2",LazyLog.Level.INFO,LazyLog.Level.ERROR)
     )
 
